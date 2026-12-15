@@ -1,0 +1,30 @@
+{
+  "reference": {
+    "title": "Field Notes / Launch Film 04",
+    "source": "simulated-reference-metadata",
+    "captured_at": "2026-01-18T09:30:00Z",
+    "fps": 30,
+    "notes": "Percussive editorial reveals, restrained depth, and a single decisive dolly-zoom on chapter changes."
+  },
+  "motion": {
+    "tempo_bpm": 112,
+    "energy": 0.72,
+    "stiffness": 210,
+    "damping": 24,
+    "mass": 0.9,
+    "overshoot": 0.12,
+    "stagger_direction": "reading-order"
+  },
+  "camera": {
+    "rig": "dolly-zoom",
+    "intensity": 0.45,
+    "parallax": 0.3,
+    "snap_pan_degrees": 18
+  },
+  "grammar": {
+    "enter": "masked-reveal",
+    "exit": "collapse-to-origin",
+    "panel": "clip-wipe",
+    "reduced_motion": "opacity-only"
+  }
+}
